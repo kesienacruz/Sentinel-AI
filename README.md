@@ -45,7 +45,7 @@ Gemini / OpenAI LLM
 Natural Language Report
     ↓
 Streamlit Dashboard
-```text
+```
 
 ## Technologies Used
 Python
