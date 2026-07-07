@@ -1,5 +1,30 @@
+# Python
 venv/
 __pycache__/
 *.pyc
+
+# Environment variables
+.env
+
+# Jupyter
 .ipynb_checkpoints/
-models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python cache
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model files 
+*.pkl
+
+# Reports
+reports/*.txt
+

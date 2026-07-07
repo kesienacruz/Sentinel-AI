@@ -1,0 +1,11 @@
+duration,protocol,service,src_bytes,dst_bytes,failed_logins,login_hour,label
+12,tcp,http,300,450,0,9,normal
+8,tcp,http,250,400,0,10,normal
+25,tcp,ftp,900,300,1,11,normal
+3,udp,dns,120,100,0,14,normal
+60,tcp,http,400,500,0,15,normal
+5,tcp,ssh,100,80,3,2,attack
+4,tcp,ssh,150,70,5,1,attack
+120,tcp,ftp,5000,300,2,3,attack
+2,udp,dns,10000,50,0,23,attack
+200,tcp,http,8000,200,4,0,attack
