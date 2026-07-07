@@ -48,18 +48,19 @@ Streamlit Dashboard
 ```
 
 ## Technologies Used
-Python
-Pandas
-NumPy
-Scikit-learn
-Streamlit
-Joblib
-Google Gemini API
-Python-dotenv
-Git
-GitHub
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Joblib
+- Google Gemini API
+- Python-dotenv
+- Git
+- GitHub
 
 ## Project Structure
+```text
 sentinel-ai/
 │
 ├── app.py
@@ -75,6 +76,7 @@ sentinel-ai/
 ├── notebooks/
 ├── images/
 └── research/
+```
 
 ## How to Run
 1. Clone the repository
@@ -106,72 +108,74 @@ streamlit run app.py
 ## Dataset
 The first version uses sample cybersecurity log data.
 Future versions will use public cybersecurity datasets such as:
-*UNSW-NB15
-*CICIDS2017
-*CERT Insider Threat Dataset
+- UNSW-NB15
+- CICIDS2017
+- CERT Insider Threat Dataset
 
 ## Machine Learning Model
 The current version uses a Random Forest Classifier to classify network activity as either:
-*Normal
-*Attack
+- Normal
+- Attack
 
 ## LLM Explanation Engine
 Sentinel AI uses an LLM explanation module to generate human-readable cybersecurity analysis.
 
 The explanation includes:
-*Why the activity may be suspicious
-*Possible threat type
-*Recommended security action
+- Why the activity may be suspicious
+- Possible threat type
+- Recommended security action
 
 ## Research Contributions
 This project demonstrates the integration of:
-*Artificial Intelligence
-*Behavioural threat detection
-*Machine learning
-*Explainable AI
-*Large Language Models
-*Cybersecurity analytics
+- Artificial Intelligence
+- Behavioural threat detection
+- Machine learning
+- Explainable AI
+- Large Language Models
+- Cybersecurity analytics
 
 ## Roadmap
 Version 1
-*CSV upload
-*Random Forest model
-*Risk scoring
-*Streamlit dashboard
-*LLM-powered explanations
-*AI-generated recommendations
-*Incident reporting
+- CSV upload
+- Random Forest model
+- Risk scoring
+- Streamlit dashboard
+- LLM-powered explanations
+- AI-generated recommendations
+- Incident reporting
 
 Version 2
-*Real cybersecurity datasets
-*Confusion matrix
-*Model comparison
-*Performance evaluation
+- Real cybersecurity datasets
+- Confusion matrix
+- Model comparison
+- Performance evaluation
 
 Version 3
-*Graph-based threat profiling
-*Knowledge graph integration
-*Vector database integration
+- Graph-based threat profiling
+- Knowledge graph integration
+- Vector database integration
 
 Version 4
-*Agentic AI response system
-*Autonomous cyber defence assistant
-*Multi-agent security operations platform
+- Agentic AI response system
+- Autonomous cyber defence assistant
+- Multi-agent security operations platform
 
 ## Future Research Direction
 Future work will focus on:
 
-*Agentic AI for autonomous cyber defence
-*Behavioural graph representation learning
-*Vectorized knowledge integration
-*Multi-hop stealthy threat profiling
-*IoT network security
-*LLM-powered security operations
-*Graph neural networks for cyber threat detection
+- Agentic AI for autonomous cyber defence
+- Behavioural graph representation learning
+- Vectorized knowledge integration
+- Multi-hop stealthy threat profiling
+- IoT network security
+- LLM-powered security operations
+- Graph neural networks for cyber threat detection
 
 ## Author
 Kesiena Cruz Ohwota
+
 Software Engineer | AI & Cybersecurity Research Enthusiast
+
 LinkedIn: https://www.linkedin.com/in/kesiena-c-ohwota-ba715291
 
 
